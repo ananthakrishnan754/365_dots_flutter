@@ -1,6 +1,13 @@
 # 365 Dots Live Wallpaper & Productivity Suite
 
-![365 Dots Interface Preview](assets/dots365_preview.png)
+## Application Screenshots
+
+<div align="center">
+  <img src="images/WhatsApp%20Image%202026-05-13%20at%209.27.53%20AM.jpeg" width="23%" alt="Screenshot 1" />
+  <img src="images/WhatsApp%20Image%202026-05-13%20at%209.27.53%20AM%20(1).jpeg" width="23%" alt="Screenshot 2" />
+  <img src="images/WhatsApp%20Image%202026-05-13%20at%209.27.54%20AM.jpeg" width="23%" alt="Screenshot 3" />
+  <img src="images/WhatsApp%20Image%202026-05-13%20at%209.27.54%20AM%20(1).jpeg" width="23%" alt="Screenshot 4" />
+</div>
 
 **365 Dots** is a premium, minimalist productivity application built with Flutter and supercharged by a highly optimized native Android Live Wallpaper (`WallpaperService`). Designed to keep your core daily focus goals front and center, the app visualizes your entire year at a glance using a 365-day dot matrix directly on your lock screen and home screen. Each dot corresponds to a day of the year, glowing with proportional brightness based on your daily task completion.
 
